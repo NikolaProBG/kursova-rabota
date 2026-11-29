@@ -1,0 +1,157 @@
+:root {
+  --primary-color: #333;
+  --accent-color: #6b4f4f;
+  --bg-color: #f9f9f9;
+  --font-stack: 'Arial', sans-serif;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: var(--font-stack);
+  color: var(--primary-color);
+  background: var(--bg-color);
+  line-height: 1.6;
+}
+header {
+  background: var(--accent-color);
+  color: #fff;
+  padding: 1rem 2rem;
+}
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.nav-list a {
+  color: #fff;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+.nav-list a:hover {
+  opacity: 0.8;
+}
+main {
+  padding: 2rem;
+}
+section {
+  margin-bottom: 2rem;
+}
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 0.5rem;
+}
+p {
+  margin-bottom: 1rem;
+}
+blockquote {
+  border-left: 4px solid var(--accent-color);
+  padding: 0.5rem 1rem;
+  background: #fff;
+  margin-bottom: 1rem;
+}
+pre {
+  background: #eee;
+  padding: 1rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ddd;
+}
+code {
+  background: #eee;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-family: monospace;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+}
+
+figure {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 0.9em;
+  color: var(--primary-color);
+  margin-top: 0.5rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+th, td {
+  border: 1px solid var(--primary-color);
+  padding: 0.5rem;
+  text-align: left;
+}
+
+thead {
+  background: var(--accent-color);
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background: #f1f1f1;
+}
+
+tfoot td {
+  font-weight: bold;
+  border-top: 2px solid var(--primary-color);
+}
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+fieldset {
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+button {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 0.5rem;
+  transform: scale(1.1);
+}
+
+button {
+  background: var(--accent-color);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  margin-top: 1.5rem;
+  transition: opacity 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
